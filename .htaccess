@@ -1,0 +1,4 @@
+# Fichier .htaccess minimal
+# Nous n'utilisons pas la réécriture d'URL dans cette approche
+Options -Indexes
+
